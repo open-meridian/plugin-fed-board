@@ -7,7 +7,7 @@ weekly foreign exchange rates, as prices; [H.15](https://www.federalreserve.gov/
 selected interest rates; and the Board's
 [zero curve](https://www.federalreserve.gov/data/nominal-yield-curve.htm)
 (`feds200628`), as rates. It holds the `data` role, a data plugin. This is
-release 1.3.0. How to set it up and use it is in [docs/](docs/README.md);
+release 1.4.0. How to set it up and use it is in [docs/](docs/README.md);
 how a plugin like it is built is documented at
 [open-meridian.dev](https://open-meridian.dev).
 
@@ -18,8 +18,8 @@ moves unchanged as its `daily` dataset, backfilled on the first run, and
 H.15 and the zero curve join it from the same publisher. GitHub redirects
 the old repository's address here.
 
-It is built on the SDK it pins, `open-meridian==0.37.1`, which declares
-contract 30 (each dataset's terms in words and how a gap in it is
+It is built on the SDK it pins, `open-meridian==0.38.0`, which declares
+contract 31 (from contract 30, each dataset's terms in words and how a gap in it is
 recovered; from contract v29 its work one class for its role, registered with
 `meridian.run`; from v27 its rates slice: the `Rate` row, recorded through
 `meridian.roles.data.rates`); its work is the lake prices the book

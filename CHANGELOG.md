@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0
+
+SDK 0.38.0, contract 31: runs on a core of contract 31, which refuses older plugins.
+
 ## 1.3.1
 
 SDK 0.37.0: waits for a lost sidecar; its storage is read once registered,
