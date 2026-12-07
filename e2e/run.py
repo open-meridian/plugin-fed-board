@@ -15,10 +15,9 @@ standard library only.
    each referential record by its administrator's code (a symbol scoped to
    nyfed, ustreasury or frb) to the platform's `INS-` record, and records
    their last month: the federal funds rate, Treasury's two par curves and
-   the zero curve. From core v28's harness (8def82a) H.15's six own records
-   (the bills, the two commercial papers, prime, primary credit, the
-   long-term average; seeded on the platform 2026-10-23, ruling 541) are
-   held too, so every record resolves and none is reported missing.
+   the zero curve. The harness holds H.15's six own records too (the bills,
+   the two commercial papers, prime, primary credit, the long-term average),
+   so every record resolves and none is reported missing.
 3. Parity: through the deployment's MCP, `read_connection` and
    `read_datasets` answer what the pages show, under the data role's names
    (contract v20) -- the release, its days, its
@@ -68,9 +67,8 @@ H15 = "fed-board:fed_h15"
 ZERO = "fed-board:fed_zero"
 PAR = "ustreasury: Daily Treasury Par Yield Curve Rates"
 REAL = "ustreasury: Daily Treasury Par Real Yield Curve Rates"
-#: The records the harness at 8def82a holds, as Datasets' Records names them:
-#: from core v28 H.15's own six too (seeded on the platform 2026-10-23,
-#: ruling 541).
+#: The records the pinned harness holds, as Datasets' Records names them,
+#: H.15's own six among them.
 HELD = (
     "nyfed: EFFR", PAR, REAL, "frb: feds200628",
     "frb: Treasury bills secondary market",

@@ -100,7 +100,7 @@ Summary. It does not stream, so it has no restart's gap to backfill.
     make ci-local                                  # lint, tests, plugin check, image, e2e: the pre-push gate
     make preview SHOTS=<dir>                       # each page in a browser with the kit, at 1440x900 and 390x844
 
-`make e2e` runs it on core's plugin harness (core v27, a5da59a) beside a
+`make e2e` runs it on the plugin harness of the runtime it pins, beside a
 reading plugin: the Board unreachable at first, then sample data reading the
 committed release of 5 October 2026, the rates read back in the right
 instruments, a past week wanted and recorded, a week not yet published and a
@@ -109,9 +109,8 @@ each referential record resolved by its administrator's code and its rows
 read back by business date (the federal funds rate, Treasury's two par
 curves from H.15, the zero curve's thirty points); both tools answering what
 the pages show; and a new container recording nothing twice and reading its
-licence on start. The harness at a5da59a predates H.15's six own records
-(ruling 541), so the e2e asserts them reported missing there; the platform
-holds them, and core's next harness carries them.
+licence on start. The harness holds H.15's six own records too, so every
+record resolves and none is reported missing.
 
 **The data suite.** `tests/test_suite.py` runs the SDK's suite on the
 plugin's own conversion, and it passes: thirteen cases are presented, its
