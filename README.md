@@ -127,7 +127,7 @@ holdings, dividends and ratings, and contract v29's derived series and
 pools' factors. The feed delay is presented (ruling 518):
 each H.15 and zero-curve rate's age at the edge from its published time.
 
-**open-meridian 0.37.0 is on PyPI** and its base image on ghcr.io: the
+**open-meridian 0.38.0 is on PyPI** and its base image on ghcr.io: the
 runners install the pin from there. Locally the Makefile builds
 both from the sibling meridian-python checkout.
 
