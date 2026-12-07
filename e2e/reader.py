@@ -79,7 +79,7 @@ class Reader(reporting.Role):
         one = lambda name: query.get(name, [""])[0]  # noqa: E731
         asked = {"subjects": [meridian.SubjectRef(entity_id=s) for s in query.get("subject", [])]}
         if query.get("dataset"):
-            asked["sources"] = SourceChoice(named=query["dataset"])
+            asked["sources"] = SourceChoice(named_datasets=query["dataset"])
         if one("kind"):
             asked["kinds"] = [one("kind")]
         if one("date"):
@@ -97,7 +97,7 @@ class Reader(reporting.Role):
     async def rates(self, query):
         one = lambda name: query.get(name, [""])[0]  # noqa: E731
         read = await rates.read_curve(self, one("subject"), one("date"),
-                                      sources=SourceChoice(named=[one("dataset")]))
+                                      sources=SourceChoice(named_datasets=[one("dataset")]))
         return {"rates": [rate_json(r) for r in read]}
 
     async def answer(self, path, query):
